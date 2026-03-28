@@ -14,6 +14,7 @@ ros2 launch vortex_operator_bridge_pkg vortex_operator_bridge_launch.py
 
 
 
+Robot:
 
 source ~/assessments/coursework2/install/setup.bash
 ros2 run vortex_operator_navigation_pkg vortex_operator_navigation_node
